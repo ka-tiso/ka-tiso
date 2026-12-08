@@ -1,9 +1,8 @@
 ## Mambo😁
-I'm Muthiani
+I'm Katiso
 
-I’m interested in problem solving🔭
-Currently polishing my vibe coding🌱 
+I’m currently polishing my vibe coding🌱 
 
-I’m looking to collaborate on anything, I love making apps especially. 
+Looking to collaborate on anything fun. 
 
 
